@@ -9110,3 +9110,60 @@ Contact Section CSS
         font-size: 1rem;
     }
 }
+
+/* ================= footer ================= */
+.ivav-footer {
+  background: #0b0f10;
+  color: #cfd8dc;
+  font-family: 'Poppins', sans-serif;
+}
+.ivav-footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 24px 40px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.ivav-footer h4 {
+  margin: 0 0 18px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+.ivav-footer__logo { height: 56px; width: auto; margin-bottom: 16px; }
+.ivav-footer p { margin: 0; font-size: 14px; line-height: 1.8; color: #9fb0b8; }
+
+.ivav-footer__links { display: flex; flex-direction: column; gap: 10px; }
+.ivav-footer__links a { font-size: 14px; color: #cfd8dc; transition: color .3s ease; }
+.ivav-footer__links a:hover { color: #13c4a1; }
+
+.ivav-footer__trust a { display: inline-block; }
+.ivav-footer__trust img {
+  display: block;
+  width: 170px;
+  height: auto;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(0,0,0,.35);
+  transition: transform .3s ease;
+}
+.ivav-footer__trust a:hover img { transform: scale(1.04); }
+
+.ivav-footer__bar {
+  padding: 18px 24px;
+  text-align: center;
+  font-size: 13px;
+  color: #7f929b;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+@media (max-width: 991px) {
+  .ivav-footer__inner { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .ivav-footer__brand { grid-column: 1 / -1; }
+}
+@media (max-width: 575px) {
+  .ivav-footer__inner { grid-template-columns: 1fr; padding-top: 48px; }
+}

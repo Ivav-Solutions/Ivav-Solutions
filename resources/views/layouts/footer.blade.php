@@ -26,16 +26,24 @@
 
 <!-- Start Footer Area -->
 <footer class="footer-area">
-    <!-- <div class="divider"></div> -->
-
     <div class="container">
         <div class="row">
             <div class="col-lg-4 col-md-6 col-sm-6">
                 <div class="single-footer-widget">
                     <div class="logo">
-                        <a href="/"><img src="{{URL::asset('assets/img/ivavsolutions_logo.png')}}" alt="image"></a>
+                        <a href="/"><img src="{{ URL::asset('assets/img/ivavsolutions_logo.png') }}" alt="IVAV Solutions"></a>
                     </div>
                     <p>We create a room for innovative ideas and experimental practices to enable quick and tangible results in bid to fulfill customer's satisfaction.</p>
+
+                    <!-- NDPC compliance badge -->
+                    <a class="ivav-ndpc"
+                       href="{{ URL::asset('assets/img/ndpc-audit-2025.pdf') }}"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="View NDP Act 2023 compliance audit acknowledgement for My IVAV Limited (PDF)">
+                        <img src="{{ URL::asset('assets/img/ndpc-audit-2025.png') }}" width="150" height="auto"
+                             alt="NDPC NDP Act 2023 Audit acknowledgement of statutory filing of compliance audit returns, 2025 - My IVAV Limited"
+                             loading="lazy">
+                    </a>
                 </div>
             </div>
 
@@ -48,51 +56,40 @@
                         <li><a href="/about-us">About Us</a></li>
                         <li><a href="/refund-policy">Refund Policy</a></li>
                         <li><a href="/privacy-policy">Privacy Policy</a></li>
-                        <li><a href="/terms-conditions">Terms & Conditions</a></li>
+                        <li><a href="/terms-conditions">Terms &amp; Conditions</a></li>
                     </ul>
                 </div>
             </div>
-
-            <!-- <div class="col-lg-2 col-md-6 col-sm-6">
-                <div class="single-footer-widget">
-                    <h3>Brands</h3>
-
-                    <ul class="support-list">
-                        <li><a href="https://ivavtech.com/" target="_blank">IvavTech</a></li>
-                        <li><a href="https://ivavtravel.com" target="_blank">IvavTravel</a></li>
-                        <li><a href="" target="_blank">IvavTalent</a></li>
-                        <li><a href="https://www.faofoundation.com/">FAO Foundation</a></li>
-                    </ul>
-                </div>
-            </div> -->
 
             <div class="col-lg-4 col-md-6 col-sm-6">
                 <div class="single-footer-widget">
                     <h3>Contact Info</h3>
 
                     <ul class="footer-contact-info">
-                        <li>Location: <a href="#" target="_blank">{{config('app.address_1')}}</a>
-                                      <a href="#" target="_blank">{{config('app.address_2')}}</a>
-                                      <a href="#" target="_blank">{{config('app.address_3')}}</a></li>
-                        <li>Email: <a href="mailto:{{config('app.email')}}"><span class="__cf_email__" data-cfemail="a6cec3cacac9e6d5d2d4c7de88c5c9cb">{{config('app.email')}}</span></a>
-                                    <a href="mailto:{{config('app.email_2')}}"><span class="__cf_email__" data-cfemail="a6cec3cacac9e6d5d2d4c7de88c5c9cb">{{config('app.email_2')}}</span></a></li>
-                        <li>Phone: <a href="tel:{{config('app.phone_1')}}">{{config('app.phone_1')}}</a></br>
-                                    <a href="tel:{{config('app.phone_2')}}">{{config('app.phone_2')}}</a></li>
+                        <li>Location:
+                            <a href="#" target="_blank">{{ config('app.address_1') }}</a>
+                            <a href="#" target="_blank">{{ config('app.address_2') }}</a>
+                            <a href="#" target="_blank">{{ config('app.address_3') }}</a>
+                        </li>
+                        <li>Email:
+                            <a href="mailto:{{ config('app.email') }}">{{ config('app.email') }}</a>
+                            <a href="mailto:{{ config('app.email_2') }}">{{ config('app.email_2') }}</a>
+                        </li>
+                        <li>Phone:
+                            <a href="tel:{{ config('app.phone_1') }}">{{ config('app.phone_1') }}</a><br>
+                            <a href="tel:{{ config('app.phone_2') }}">{{ config('app.phone_2') }}</a>
+                        </li>
                     </ul>
+
                     <ul class="social">
-                        <!-- <li><a href="#" target="_blank"><i class="bx bxl-facebook"></i></a></li>
-                        <li><a href="#" target="_blank"><i class="bx bxl-twitter"></i></a></li>
-                        <li><a href="#" target="_blank"><i class="bx bxl-linkedin"></i></a></li> -->
-                        <li><a href="https://www.linkedin.com/company/ivav-solutions/" target="_blank"><i class="bx bxl-instagram"></i></a></li>
+                        <li><a href="https://www.linkedin.com/company/ivav-solutions/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a></li>
                     </ul>
                 </div>
             </div>
         </div>
 
         <div class="copyright-area">
-            <p>Copyright @ {{ date('Y') }} 
-                {{config('app.name')}}. </a>
-            </p>
+            <p>&copy; {{ date('Y') }} {{ config('app.name') }}. All rights reserved.</p>
         </div>
     </div>
 </footer>
